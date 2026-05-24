@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aanya Sharma | UX Designer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky navigation: stays pinned at the top while the user scrolls the page -->
+  <nav class="nav">
+
+    <!-- Brand: your name on the left; acts as a home link -->
+    <a href="index.html" class="nav-brand">Aanya Sharma</a>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="nav-menu"
+    >
+      <span class="nav-toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Nav links: main sections of the portfolio, aligned to the right -->
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+    </div>
+
+  </nav>
+
+  <section class="hero">
+    <p class="hero-eyebrow">PORTFOLIO 2026</p>
+    <h1 class="hero-headline">I design products people actually enjoy using.</h1>
+    <p class="hero-subheadline">Senior UX Designer with 5 years of experience in fintech, edtech and healthcare.</p>
+    <a href="projects.html" class="hero-cta btn-shine">See My Work →</a>
+    <div class="hero-scroll" aria-hidden="true"><span class="hero-scroll-dot"></span></div>
+  </section>
+
+  <section class="skills">
+    <h2 class="skills-heading">What I Do</h2>
+    <p class="skills-tagline">A toolkit shaped by 5 years of shipping real products.</p>
+
+    <div class="skills-grid">
+
+      <!-- Card 1: User Research -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">🎨</span>
+        <h3 class="skill-name">User Research</h3>
+        <p class="skill-desc">Interviews, surveys and usability tests that uncover real user needs.</p>
+      </article>
+
+      <!-- Card 2: UI Design -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">🖌️</span>
+        <h3 class="skill-name">UI Design</h3>
+        <p class="skill-desc">Pixel-perfect interfaces built in Figma with reusable design systems.</p>
+      </article>
+
+      <!-- Card 3: Information Architecture -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">🧭</span>
+        <h3 class="skill-name">Information Architecture</h3>
+        <p class="skill-desc">Clear sitemaps and flows that make complex products feel simple.</p>
+      </article>
+
+      <!-- Card 4: Prototyping -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">📐</span>
+        <h3 class="skill-name">Prototyping</h3>
+        <p class="skill-desc">High-fidelity, clickable prototypes that validate ideas before a single line of code.</p>
+      </article>
+
+      <!-- Card 5: Accessibility -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">♿</span>
+        <h3 class="skill-name">Accessibility</h3>
+        <p class="skill-desc">WCAG-compliant designs that work for everyone, on every device.</p>
+      </article>
+
+      <!-- Card 6: Design Systems -->
+      <article class="skill-card reveal">
+        <span class="skill-icon" aria-hidden="true">📊</span>
+        <h3 class="skill-name">Design Systems</h3>
+        <p class="skill-desc">Scalable component libraries that keep teams shipping fast and consistently.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <div class="footer-col footer-brand">
+        <p class="footer-brand-name">Aanya Sharma</p>
+        <p class="footer-tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">Quick links</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">Social</h2>
+        <ul class="footer-social footer-social-icons">
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><span aria-hidden="true">💼</span></a></li>
+          <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Dribbble"><span aria-hidden="true">🎨</span></a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Twitter"><span aria-hidden="true">🐦</span></a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="social-icon-btn" aria-label="Email"><span aria-hidden="true">✉️</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Aanya Sharma — Built with curiosity and Cursor.<span class="footer-heart" aria-hidden="true"> ♥</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
